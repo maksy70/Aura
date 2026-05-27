@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+asyncpg
+alembic
+python-dotenv
+psycopg2-binary
+pydantic
+passlib[bcrypt]
+python-jose[cryptography]
